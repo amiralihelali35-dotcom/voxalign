@@ -27,7 +27,9 @@ jobs:
           targets: wasm32-unknown-unknown
 
       - name: Install wasm-pack
-        run: cargo install wasm-pack --locked --version 0.15.1
+        uses: jetli/wasm-pack-action@0d096b588b4e5a7de8c28de67e11e945404e9efa
+        with:
+          version: v0.15.1
 
       - name: Build WebAssembly application
         run: wasm-pack build voxalign-wasm --profile wasm --target web --out-dir web/pkg -- --locked
