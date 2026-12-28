@@ -9,7 +9,7 @@ const EXAMPLES = {
   Polish: { iwona: "Iwona, 7 s", ryszard: "Ryszard, a long story, 85 s" },
 };
 const RATE = 16000;
-const MAX_MINUTES = 30;
+const MAX_MINUTES = 40;
 const PEAKS_PER_SECOND = 100;
 
 const $ = (id) => document.getElementById(id);
