@@ -27,7 +27,7 @@ jobs:
           targets: wasm32-unknown-unknown
 
       - name: Install wasm-pack
-        uses: jetli/wasm-pack-action@0d096b588b4e5a7de8c28de67e11e945404e9efa
+        uses: jetli/wasm-pack-action@v0.4.0
         with:
           version: v0.15.1
 
