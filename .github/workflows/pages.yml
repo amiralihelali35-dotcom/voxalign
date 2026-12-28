@@ -32,6 +32,10 @@ jobs:
           version: v0.15.1
 
       - name: Build WebAssembly application
+        env:
+          CARGO_PROFILE_WASM_LTO: "false"
+          CARGO_PROFILE_WASM_CODEGEN_UNITS: "16"
+          CARGO_PROFILE_WASM_OPT_LEVEL: "2"
         run: wasm-pack build voxalign-wasm --profile wasm --target web --out-dir web/pkg -- --locked
 
       - name: Configure GitHub Pages
